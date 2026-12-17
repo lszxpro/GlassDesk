@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "name": "Relógio e memória",
+  "author": "Exemplo GlassDesk",
+  "description": "Relógio com data e uso real de memória.",
+  "width": 360,
+  "height": 210,
+  "background": "glass",
+  "radius": 26,
+  "elements": [
+    {
+      "type": "text",
+      "x": 24,
+      "y": 16,
+      "width": 312,
+      "height": 24,
+      "text": "MEU ESPAÇO",
+      "fontSize": 11,
+      "bold": true,
+      "color": "@muted"
+    },
+    {
+      "type": "text",
+      "x": 24,
+      "y": 44,
+      "width": 312,
+      "height": 65,
+      "text": "{time}",
+      "fontSize": 48,
+      "bold": true,
+      "color": "@ink"
+    },
+    {
+      "type": "text",
+      "x": 24,
+      "y": 113,
+      "width": 312,
+      "height": 26,
+      "text": "{day} · {date}",
+      "fontSize": 13,
+      "color": "@muted"
+    },
+    {
+      "type": "text",
+      "x": 24,
+      "y": 151,
+      "width": 312,
+      "height": 25,
+      "text": "Memória RAM: {ram}",
+      "fontSize": 12,
+      "color": "@ink"
+    },
+    {
+      "type": "progress",
+      "x": 24,
+      "y": 183,
+      "width": 312,
+      "height": 8,
+      "source": "ram",
+      "color": "@accent",
+      "secondaryColor": "#33404D",
+      "radius": 4
+    }
+  ]
+}
