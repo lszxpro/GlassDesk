@@ -5,7 +5,7 @@
 A portable Windows app that adds translucent Liquid Glass desktop widgets, a Dynamic Island, a compact Quick Launcher, and optional, reversible visual tweaks for the taskbar and system windows.
 
 
-
+<img width="1242" height="882" alt="image" src="https://github.com/user-attachments/assets/2ea71857-bc7b-4aa7-ab70-9ce11a0a2522" />
 
 ## What already works
 
