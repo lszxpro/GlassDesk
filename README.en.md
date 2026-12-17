@@ -4,8 +4,8 @@
 
 A portable Windows app that adds translucent Liquid Glass desktop widgets, a Dynamic Island, a compact Quick Launcher, and optional, reversible visual tweaks for the taskbar and system windows.
 
-<!-- Replace with your preferred screenshot or remove the verification/ folder before publishing -->
-![GlassDesk preview](verification/dashboard.png)
+
+
 
 ## What already works
 
