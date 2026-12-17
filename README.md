@@ -5,7 +5,7 @@
 Aplicativo portátil para Windows que adiciona widgets translúcidos no estilo Liquid Glass, Dynamic Island, um Quick Launcher compacto e ajustes visuais opcionais e reversíveis para a barra de tarefas e janelas do sistema.
 
 
-
+<img width="1242" height="882" alt="image" src="https://github.com/user-attachments/assets/2ea71857-bc7b-4aa7-ab70-9ce11a0a2522" />
 
 ## O que já funciona
 
